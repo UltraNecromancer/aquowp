@@ -1,0 +1,15 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+The MIT license in LICENSE applies to the original funiq-trading code.
+Third-party source code, SDK headers, binaries and accompanying materials
+retain their original copyright notices and licenses. They are not relicensed
+under the project MIT license.
+
+Bundled third-party components include Eigen, eventpp, spdlog/fmt, dotenv,
+BS_thread_pool, INI, croncpp and tinyxml2. Retain their embedded notices and
+review their complete upstream license terms before distributing a release.
+
+ATP / Archforce and KSQMD SDK headers, binaries, keys and authorization
+materials are not distributed in this repository. Obtain the required SDK
+files and applicable permissions directly from the corresponding provider.
+See lib/atp/README.md and lib/ksqmd/README.md for local installation layouts.
+The project MIT license does not grant rights to those separately obtained SDKs.
